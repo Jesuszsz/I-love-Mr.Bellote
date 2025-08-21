@@ -1,0 +1,51 @@
+body {
+	background-color: white;
+	font-family:"Times New Roman", Times, serif;
+	font-size: 12pt;
+	color: #800000;/* Dark maroon for body text */
+	text-align: center;/*Keeps paragraphs left-aligned */
+	}
+h1 {
+		display:inline-block;	/*Shrinks width to fit text*/
+		background-color:lightblue;/* Background only around text*/
+		font-size: 32pt;
+		color: red;		/*Bright red text*/
+		padding: 5px 10px;	/*Space around the text*/
+		margin: 20px auto;	/*Centers the h1 horizontally */
+		text-align: center;	/*Centers text inside the h1 box */
+}
+h2{
+			display:inline-block;	/*Shrinks width to fit text*/
+		background-color:lightblue;/* Background only around text*/
+		font-size: 32pt;
+		color: red;		/*Bright red text*/
+		padding: 5px 10px;	/*Space around the text*/
+		margin: 20px auto;	/*Centers the h1 horizontally */
+		text-align: left;	/*Centers text inside the h1 box */
+} 
+p {
+
+font-family:"Times New Roman", Times, Serif;
+font-size:12pt;
+color:black;
+text-align:left;
+}
+p.shrt{
+display:inline-block;
+background-color:lightyellow;
+width:600px;
+padding: 5 px 10 px;
+margin: 10 px 0;
+text-align:center;
+
+}
+
+img{
+display:block;
+float:left;
+margin: 0n 15px 15px 0
+}
+.row{
+display:flex;
+gap:20 px;
+}
